@@ -43,3 +43,7 @@ git clone https://github.com/ASHTOW2102/ML_PROJECTS.git
 
 # Navigate into the project folder
 cd (choose the project which you want to access)
+
+# Install dependencies
+pip install -r requirements.txt
+```
